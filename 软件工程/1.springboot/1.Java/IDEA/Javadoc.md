@@ -1,0 +1,4 @@
+- `ctrl + N`    查看类
+- `ctrl + F12` 查看当前类里的方法
+- `ctrl + Q`    查看当前方法的作用
+- `ctrl + alt + F1` 或  `ctrl + alt + L` 格式化代码

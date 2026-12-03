@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="608" viewBox="0 0 540 608" role="img" aria-labelledby="title desc">
+  <title id="title">三阶 B 树：分裂、借键、合并</title>
+  <desc id="desc">插入 30 后，20 上移做新根，10 和 30 分到两个叶子。插入 5 后删除 30，左叶借出 10 上移，原根 20 下移到右叶。再删 20，不能借键，合并后新根为 5、10。</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0l6 3-6 3z" fill="#007569"/></marker>
+  </defs>
+  <style>
+    text { font-family: "Microsoft YaHei UI","Noto Sans CJK SC",system-ui,sans-serif; fill:#183044 }
+    .title { font-size:21px; font-weight:700 }
+    .step { font-size:18px; font-weight:700 }
+    .copy { font-size:16px; fill:#415569 }
+    .key { font-size:20px; font-weight:700; text-anchor:middle; dominant-baseline:central }
+    .branch { stroke:#62798c; stroke-width:2; fill:none }
+    .node { stroke:#a4b6c3; stroke-width:1.5; fill:#ffffff }
+    .focus { stroke:#007569; stroke-width:1.7; fill:#dff3ee }
+    .temp { stroke:#a45d14; stroke-width:1.6; stroke-dasharray:4 3; fill:#fff1db }
+    .divider { stroke:#d5e0e8; stroke-width:1 }
+  </style>
+  <rect width="540" height="608" rx="14" fill="#f5f9fc"/>
+  <text class="title" x="20" y="35">三阶 B 树：分裂、借键、合并</text>
+  <path class="divider" d="M20 174H520M20 311H520M20 448H520"/>
+
+  <text class="step" x="20" y="73">① 插入 30：根溢出</text>
+  <rect class="temp" x="22" y="105" width="148" height="34" rx="6"/>
+  <text class="key" x="96" y="122">10 · 20 · 30</text>
+  <path d="M184 122H280" stroke="#007569" stroke-width="2" marker-end="url(#arrow)"/>
+  <text class="copy" x="189" y="110">20 上移</text>
+  <path class="branch" d="M408 103L345 130M408 103l63 27"/>
+  <rect class="focus" x="377" y="70" width="62" height="34" rx="6"/>
+  <text class="key" x="408" y="87">20</text>
+  <rect class="node" x="314" y="130" width="62" height="30" rx="6"/>
+  <rect class="node" x="440" y="130" width="62" height="30" rx="6"/>
+  <text class="key" x="345" y="145">10</text>
+  <text class="key" x="471" y="145">30</text>
+
+  <text class="step" x="20" y="210">② 删除 30：右叶下溢</text>
+  <text class="copy" x="20" y="239">此前已插入 5。</text>
+  <text class="copy" x="20" y="263">左叶有两个键，可以借。</text>
+  <path class="branch" d="M408 246L345 267M408 246l63 21"/>
+  <rect class="focus" x="377" y="213" width="62" height="34" rx="6"/>
+  <text class="key" x="408" y="230">20</text>
+  <rect class="node" x="305" y="267" width="80" height="30" rx="6"/>
+  <rect class="temp" x="435" y="267" width="72" height="30" rx="6"/>
+  <text class="key" x="345" y="282">5 · 10</text>
+  <text class="key" x="471" y="282">空</text>
+
+  <text class="step" x="20" y="348">③ 通过根借键</text>
+  <text class="copy" x="20" y="377">10 从左叶上移，</text>
+  <text class="copy" x="20" y="401">原根 20 下移到右叶。</text>
+  <path class="branch" d="M408 383L345 404M408 383l63 21"/>
+  <rect class="focus" x="377" y="350" width="62" height="34" rx="6"/>
+  <text class="key" x="408" y="367">10</text>
+  <rect class="node" x="314" y="404" width="62" height="30" rx="6"/>
+  <rect class="focus" x="440" y="404" width="62" height="30" rx="6"/>
+  <text class="key" x="345" y="419">5</text>
+  <text class="key" x="471" y="419">20</text>
+
+  <text class="step" x="20" y="486">④ 再删 20：不能借，合并</text>
+  <text class="copy" x="20" y="519">左叶 5 与父键 10 合并。</text>
+  <text class="copy" x="20" y="545">原根变空，新根只剩一层。</text>
+  <rect class="focus" x="351" y="506" width="114" height="42" rx="6"/>
+  <text class="key" x="408" y="527">5 · 10</text>
+
+  <text class="copy" x="20" y="584">虚线标出需要修复的结点；青色标出移动或合并后的键。</text>
+</svg>

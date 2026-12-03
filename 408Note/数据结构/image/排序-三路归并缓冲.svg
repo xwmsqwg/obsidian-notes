@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="434" viewBox="0 0 540 434" role="img" aria-labelledby="title desc">
+  <title id="title">三路归并：三个输入缓冲和一个输出缓冲</title>
+  <desc id="desc">磁盘有三个有序段。先把各段第一块读到输入缓冲，比较段首 3、1、4，选 1 放进输出缓冲。下一次第 2 路段首变为 7。</desc>
+  <defs>
+    <marker id="end" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0l6 3-6 3z" fill="#62798c"/></marker>
+    <marker id="win" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0l6 3-6 3z" fill="#007569"/></marker>
+  </defs>
+  <style>
+    text { font-family:"Microsoft YaHei UI","Noto Sans CJK SC",system-ui,sans-serif; fill:#183044 }
+    .title { font-size:21px; font-weight:700 }
+    .label { font-size:17px; font-weight:700; text-anchor:middle }
+    .copy { font-size:17px; fill:#415569; text-anchor:middle }
+    .key { font-size:21px; font-weight:700; text-anchor:middle; dominant-baseline:central }
+    .disk { fill:#edf3f7; stroke:#a4b6c3; stroke-width:1.4 }
+    .box { fill:#fff; stroke:#a4b6c3; stroke-width:1.5 }
+    .yes { fill:#dff3ee; stroke:#007569; stroke-width:1.7 }
+    .line { fill:none; stroke:#62798c; stroke-width:1.6; marker-end:url(#end) }
+    .winner { fill:none; stroke:#007569; stroke-width:2; marker-end:url(#win) }
+  </style>
+  <rect width="540" height="434" rx="14" fill="#f5f9fc"/>
+  <text class="title" x="20" y="35">三路归并的一步：选最小段首</text>
+  <text class="label" x="100" y="73">外存段 A</text>
+  <text class="label" x="270" y="73">外存段 B</text>
+  <text class="label" x="440" y="73">外存段 C</text>
+  <rect class="disk" x="29" y="83" width="142" height="35" rx="6"/>
+  <rect class="disk" x="199" y="83" width="142" height="35" rx="6"/>
+  <rect class="disk" x="369" y="83" width="142" height="35" rx="6"/>
+  <text class="copy" x="100" y="107">3  8 ｜ 9  11</text>
+  <text class="copy" x="270" y="107">1  7 ｜ 10  14</text>
+  <text class="copy" x="440" y="107">4  6 ｜ 12  13</text>
+  <path class="line" d="M100 120v20"/>
+  <path class="line" d="M270 120v20"/>
+  <path class="line" d="M440 120v20"/>
+
+  <rect class="box" x="29" y="150" width="142" height="67" rx="7"/>
+  <rect class="box" x="199" y="150" width="142" height="67" rx="7"/>
+  <rect class="box" x="369" y="150" width="142" height="67" rx="7"/>
+  <text class="label" x="100" y="173">输入缓冲 A</text>
+  <text class="label" x="270" y="173">输入缓冲 B</text>
+  <text class="label" x="440" y="173">输入缓冲 C</text>
+  <text class="key" x="83" y="195">3</text>
+  <text class="key" x="117" y="195">8</text>
+  <rect class="yes" x="240" y="180" width="26" height="28" rx="5"/>
+  <text class="key" x="253" y="195">1</text>
+  <text class="key" x="287" y="195">7</text>
+  <text class="key" x="423" y="195">4</text>
+  <text class="key" x="457" y="195">6</text>
+
+  <path class="line" d="M100 219v24h55"/>
+  <path class="winner" d="M270 219v18"/>
+  <path class="line" d="M440 219v24h-55"/>
+  <rect class="yes" x="163" y="247" width="214" height="40" rx="6"/>
+  <text class="label" x="270" y="272">比较 3、1、4，选 1</text>
+  <path class="winner" d="M270 290v18"/>
+
+  <rect class="box" x="176" y="313" width="188" height="63" rx="7"/>
+  <text class="label" x="270" y="336">输出缓冲</text>
+  <text class="key" x="253" y="356">1</text>
+  <text class="key" x="287" y="356">·</text>
+  <text class="copy" x="270" y="407">B 路下一条是 7；输出缓冲写满再写回外存。</text>
+</svg>
