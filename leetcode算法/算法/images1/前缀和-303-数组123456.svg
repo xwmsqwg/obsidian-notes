@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="318" viewBox="0 0 760 318" role="img" aria-labelledby="title desc">
+<title id="title">求下标 2 到 4 的区间和</title>
+<desc id="desc">前五个数之和 15，减去前两个数之和 3，留下 3、4、5，和为 12。</desc>
+<rect width="760" height="318" rx="16" fill="#141d29"/>
+<g font-family="Segoe UI,Microsoft YaHei UI,Microsoft YaHei,sans-serif" text-anchor="middle" font-size="22" fill="#b9c6d6">
+<text x="70" y="79" fill="#b9c6d6" font-size="22" font-weight="500">下标</text>
+<text x="70" y="133" fill="#f0f6ff" font-size="23" font-weight="600">nums</text>
+<text x="70" y="209" fill="#b9c6d6" font-size="22" font-weight="500">前缀长度</text>
+<text x="70" y="253" fill="#f0f6ff" font-size="21" font-weight="600">preSum</text>
+<text x="371" y="32" fill="#f0f6ff" font-size="23" font-weight="600">前 5 个数相加得 15</text><path d="M136 56 V44 H606 V56" fill="none" stroke="#e2e9f2" stroke-width="2.5"/>
+<text x="183" y="79" fill="#a8b4c2" font-size="20" font-weight="500">0</text><rect x="138" y="93" width="90" height="58" rx="5" fill="#203a5c"/>
+<text x="183" y="132" fill="#9bc6ff" font-size="30" font-weight="700">1</text>
+<text x="277" y="79" fill="#a8b4c2" font-size="20" font-weight="500">1</text><rect x="232" y="93" width="90" height="58" rx="5" fill="#203a5c"/>
+<text x="277" y="132" fill="#9bc6ff" font-size="30" font-weight="700">2</text>
+<text x="371" y="79" fill="#79e4c4" font-size="20" font-weight="500">2</text><rect x="326" y="93" width="90" height="58" rx="5" fill="#123e3c"/>
+<text x="371" y="132" fill="#79e4c4" font-size="30" font-weight="700">3</text>
+<text x="465" y="79" fill="#a8b4c2" font-size="20" font-weight="500">3</text><rect x="420" y="93" width="90" height="58" rx="5" fill="#123e3c"/>
+<text x="465" y="132" fill="#79e4c4" font-size="30" font-weight="700">4</text>
+<text x="559" y="79" fill="#79e4c4" font-size="20" font-weight="500">4</text><rect x="514" y="93" width="90" height="58" rx="5" fill="#123e3c"/>
+<text x="559" y="132" fill="#79e4c4" font-size="30" font-weight="700">5</text>
+<text x="653" y="79" fill="#a8b4c2" font-size="20" font-weight="500">5</text><rect x="608" y="93" width="90" height="58" rx="5" fill="#222e3b"/>
+<text x="653" y="132" fill="#a8b4c2" font-size="30" font-weight="700">6</text><path d="M136 152 V182" stroke="#b9c6d6" stroke-width="1.2" stroke-dasharray="4 4"/><circle cx="136" cy="183" r="3.4" fill="#b9c6d6"/>
+<text x="136" y="209" fill="#b9c6d6" font-size="20" font-weight="500">0</text>
+<text x="136" y="252" fill="#b9c6d6" font-size="26" font-weight="650">0</text><path d="M230 152 V182" stroke="#b9c6d6" stroke-width="1.2" stroke-dasharray="4 4"/><circle cx="230" cy="183" r="3.4" fill="#b9c6d6"/>
+<text x="230" y="209" fill="#b9c6d6" font-size="20" font-weight="500">1</text>
+<text x="230" y="252" fill="#b9c6d6" font-size="26" font-weight="650">1</text><path d="M324 152 V182" stroke="#9bc6ff" stroke-width="2.5" stroke-dasharray="4 4"/><circle cx="324" cy="183" r="3.4" fill="#9bc6ff"/>
+<text x="324" y="209" fill="#9bc6ff" font-size="20" font-weight="500">2</text><rect x="297" y="220" width="54" height="43" rx="7" fill="#203a5c"/>
+<text x="324" y="252" fill="#9bc6ff" font-size="26" font-weight="650">3</text><path d="M418 152 V182" stroke="#b9c6d6" stroke-width="1.2" stroke-dasharray="4 4"/><circle cx="418" cy="183" r="3.4" fill="#b9c6d6"/>
+<text x="418" y="209" fill="#b9c6d6" font-size="20" font-weight="500">3</text>
+<text x="418" y="252" fill="#b9c6d6" font-size="26" font-weight="650">6</text><path d="M512 152 V182" stroke="#b9c6d6" stroke-width="1.2" stroke-dasharray="4 4"/><circle cx="512" cy="183" r="3.4" fill="#b9c6d6"/>
+<text x="512" y="209" fill="#b9c6d6" font-size="20" font-weight="500">4</text>
+<text x="512" y="252" fill="#b9c6d6" font-size="26" font-weight="650">10</text><path d="M606 152 V182" stroke="#79e4c4" stroke-width="2.5" stroke-dasharray="4 4"/><circle cx="606" cy="183" r="3.4" fill="#79e4c4"/>
+<text x="606" y="209" fill="#79e4c4" font-size="20" font-weight="500">5</text><rect x="579" y="220" width="54" height="43" rx="7" fill="#123e3c"/>
+<text x="606" y="252" fill="#79e4c4" font-size="26" font-weight="650">15</text><path d="M700 152 V182" stroke="#b9c6d6" stroke-width="1.2" stroke-dasharray="4 4"/><circle cx="700" cy="183" r="3.4" fill="#b9c6d6"/>
+<text x="700" y="209" fill="#b9c6d6" font-size="20" font-weight="500">6</text>
+<text x="700" y="252" fill="#b9c6d6" font-size="26" font-weight="650">21</text><text x="380" y="298" font-size="24" font-weight="650" fill="#f0f6ff"><tspan fill="#79e4c4">preSum[5]</tspan> − <tspan fill="#9bc6ff">preSum[2]</tspan> = 15 − 3 = 12</text></g></svg>

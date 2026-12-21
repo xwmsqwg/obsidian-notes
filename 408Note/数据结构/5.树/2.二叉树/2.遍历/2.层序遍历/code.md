@@ -1,169 +1,113 @@
+队列沿用 [[3.队列/2.循环队列/code.md|循环队列笔记]] 的写法：`front` 指向队头前一格，`rear` 指向队尾，入队和出队都**先移动下标，再读写**。队列存的是 `TreeNode*`，不是整数。
+
 ```c
-#include <stdio.h>
-#include <stdlib.h>
-#define MAX_SIZE 100
-typedef char Tree_Data_Type;
+#define LEVEL_QUEUE_CAPACITY 100
 
-//树结点结构体
-typedef struct TreeNode
-{
-    Tree_Data_Type data;
-    struct TreeNode* LeftChild;
-    struct TreeNode* RightChild;
-}TreeNode;
 
-typedef TreeNode* ElementType;
-
-//队列结构体
-typedef struct
-{
-    ElementType* Data;
+typedef struct {
+    TreeNode* data[LEVEL_QUEUE_CAPACITY];
     int front, rear;
-}Queue;
-
-char str[] = "ABDH#K###E##CFI###G#J##";//#表示 NULL
-int idx = 0;
+} LevelQueue;
 
 
-
-//创建二叉树
-void CreateBTree(ElementType* T)
+bool QueueEmpty(LevelQueue* q)
 {
-    Tree_Data_Type ch;
-    ch = str[idx++];
-    if(ch == '#')
-    {
-        *T = NULL;
-    }
-    else
-    {
-        *T = (ElementType)malloc(sizeof(TreeNode));
-        (*T)->data = ch;
-        CreateBTree(&(*T)->LeftChild);
-        CreateBTree(&(*T)->RightChild);
-    }
+    return q->front == q->rear;
 }
 
 
-
-//初始化队列
-Queue* InitQueue()
+bool QueuePush(LevelQueue* q, TreeNode* node)
 {
-    Queue* Q = (Queue*)malloc(sizeof(Queue));
-    Q->Data = (ElementType*)malloc(MAX_SIZE * sizeof(ElementType));
-    Q->front = 0;
-    Q->rear = 0;
-    return Q;
+    int next = (q->rear + 1) % LEVEL_QUEUE_CAPACITY;
+    if (next == q->front) return false;
+    q->rear = next;
+    q->data[next] = node;
+    return true;
 }
 
 
-//判断队列是否为空
-int QueueEmpty(Queue* Q)
+bool QueuePop(LevelQueue* q, TreeNode** out)
 {
-    if(Q->front == Q->rear)
-    {
-        printf("队列已空\n");
-        return 1;
-    }
-    else
-    {
-        return 0;
-    }
+    if (QueueEmpty(q)) return false;
+    q->front = (q->front + 1) % LEVEL_QUEUE_CAPACITY;
+    *out = q->data[q->front];
+    return true;
 }
 
 
-
-//入队
-int enQueue(Queue* Q, ElementType x)
-{ 
-    if((Q->rear + 1) % MAX_SIZE == Q->front)
-    {
-        printf("队列已满\n");
-        return 0;
-    }
-    else
-    {
-        Q->Data[Q->rear] = x;
-        Q->rear = (Q->rear + 1) % MAX_SIZE;
-        return 1;
-    }
-}
-
-
-
-//出队
-int deQueue(Queue* Q, ElementType* x)
-{ 
-    if(Q->front == Q->rear)
-    {
-        printf("队列已空\n");
-        return 0;
-    }
-    else
-    {
-        *x = Q->Data[Q->front];
-        Q->front = (Q->front + 1) % MAX_SIZE;
-        return 1;
-    }
-}
-
-
-
-//计算队内元素的个数
-int QueueLength(Queue* Q)
+bool LevelOrder(TreeNode* startNode)
 {
-    if(!QueueEmpty(Q))
-    {
-        return Q->rear - Q->front;
-    }
-    else
-    {
-        return 0;
-    }
-} 
+    if (startNode == NULL)
+        return true;
 
+    LevelQueue q = {0};
+    QueuePush(&q, startNode);
 
+    TreeNode* currNode;
 
-//求二叉树高度（借队列层序遍历）
-int BTreeHeight(TreeNode* root)
-{
-    if(root == NULL)
+    while (!QueueEmpty(&q))
     {
-        return 0;
-    }//如果根结点为空，程序退出
-    int depth = 0;//初始化深度为0
-    Queue* q = InitQueue();
-    enQueue(q, root);//根结点入队
+        QueuePop(&q, &currNode);
+        printf("%c\n", currNode->data);
 
-    while(!QueueEmpty(q))//判断条件：队列不为空
-    {
-        int count = QueueLength(q);//从函数中获取队列中元素个数    
-        while (count > 0)
+        if (currNode->LeftChild)
         {
-            TreeNode* current;//定义一个当前结点
-            deQueue(q, &current);//把当前结点出队
-            if(current->LeftChild != NULL)//如果左子树不为为空
-            {
-                enQueue(q, current->LeftChild);//把左子树入队
-            }
-            if(current->RightChild != NULL)//如果右子树不为为空
-            {
-                enQueue(q, current->RightChild);//把右子树入队
-            }
-            count--;//把队列中元素个数清0，进行下一层遍历
+            if (!QueuePush(&q, currNode->LeftChild))
+                return false;
         }
-        depth++;//每进行一层遍历，深度加1
+
+        if (currNode->RightChild)
+        {
+            if (!QueuePush(&q, currNode->RightChild))
+                return false;
+        }
     }
-    return depth;
+    return true;
 }
 
+```
 
+```cpp
+class Solution {
+public:
+    vector<vector<int>> levelOrder(TreeNode* root)
+    {
+        if(root == nullptr)
+        {
+            return {};
+        }
 
-int main()
-{
-    TreeNode* root;
-    CreateBTree(&root);
-    printf("层序遍历的深度为：%d\n", BTreeHeight(root));
-    return 0;
-}
+        vector<vector<int>> ans;
+        queue<TreeNode*> q;
+        q.push(root);
+
+        while(!q.empty())
+        {
+            vector<int> vals;
+            int n = q.size();
+
+            for(int i = 0; i < n; i++)
+            {
+                TreeNode* currNode = q.front();
+                q.pop();
+
+                vals.push_back(currNode->val);
+
+                if(currNode->left)
+                {
+                    q.push(currNode->left);
+                }
+
+                if(currNode->right)
+                {
+                    q.push(currNode->right);
+                }
+            }
+
+            ans.push_back(vals);
+        }
+
+        return ans;
+    }
+};
 ```

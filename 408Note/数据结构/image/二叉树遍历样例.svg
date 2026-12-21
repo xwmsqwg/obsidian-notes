@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="354" viewBox="0 0 620 354" role="img" aria-labelledby="title desc">
+<title id="title">二叉树遍历样例</title><desc id="desc">A 的左右孩子是 B、C。B 的左右孩子是 D、E。C 的左右孩子是 F、G。D 的左孩子是 H，H 的右孩子是 K，F 的左孩子是 I，G 的右孩子是 J。</desc>
+<g font-family="Microsoft YaHei UI, Segoe UI, system-ui, sans-serif"><rect width="620" height="354" rx="15" fill="#f5f9fc"/>
+<line x1="310" y1="40" x2="162" y2="109" stroke="#7893a5" stroke-width="2"/>
+<text x="224" y="70.5" fill="#41596c" font-size="17" text-anchor="middle">左</text>
+<line x1="310" y1="40" x2="458" y2="109" stroke="#7893a5" stroke-width="2"/>
+<text x="396" y="70.5" fill="#41596c" font-size="17" text-anchor="middle">右</text>
+<line x1="162" y1="109" x2="89" y2="178" stroke="#7893a5" stroke-width="2"/>
+<text x="113.5" y="139.5" fill="#41596c" font-size="17" text-anchor="middle">左</text>
+<line x1="162" y1="109" x2="235" y2="178" stroke="#7893a5" stroke-width="2"/>
+<text x="210.5" y="139.5" fill="#41596c" font-size="17" text-anchor="middle">右</text>
+<line x1="458" y1="109" x2="385" y2="178" stroke="#7893a5" stroke-width="2"/>
+<text x="409.5" y="139.5" fill="#41596c" font-size="17" text-anchor="middle">左</text>
+<line x1="458" y1="109" x2="531" y2="178" stroke="#7893a5" stroke-width="2"/>
+<text x="506.5" y="139.5" fill="#41596c" font-size="17" text-anchor="middle">右</text>
+<line x1="89" y1="178" x2="53" y2="247" stroke="#7893a5" stroke-width="2"/>
+<text x="59" y="208.5" fill="#41596c" font-size="17" text-anchor="middle">左</text>
+<line x1="53" y1="247" x2="89" y2="316" stroke="#7893a5" stroke-width="2"/>
+<text x="83" y="277.5" fill="#41596c" font-size="17" text-anchor="middle">右</text>
+<line x1="385" y1="178" x2="349" y2="247" stroke="#7893a5" stroke-width="2"/>
+<text x="355" y="208.5" fill="#41596c" font-size="17" text-anchor="middle">左</text>
+<line x1="531" y1="178" x2="567" y2="247" stroke="#7893a5" stroke-width="2"/>
+<text x="561" y="208.5" fill="#41596c" font-size="17" text-anchor="middle">右</text>
+<circle cx="310" cy="40" r="20" fill="#dcf2ed" stroke="#007569" stroke-width="1.6"/>
+<text x="310" y="47" fill="#183044" text-anchor="middle" font-size="21" font-weight="650">A</text>
+<circle cx="162" cy="109" r="20" fill="#dcf2ed" stroke="#007569" stroke-width="1.6"/>
+<text x="162" y="116" fill="#183044" text-anchor="middle" font-size="21" font-weight="650">B</text>
+<circle cx="458" cy="109" r="20" fill="#dcf2ed" stroke="#007569" stroke-width="1.6"/>
+<text x="458" y="116" fill="#183044" text-anchor="middle" font-size="21" font-weight="650">C</text>
+<circle cx="89" cy="178" r="20" fill="#fff" stroke="#9bb2c2" stroke-width="1.6"/>
+<text x="89" y="185" fill="#183044" text-anchor="middle" font-size="21" font-weight="650">D</text>
+<circle cx="235" cy="178" r="20" fill="#fff" stroke="#9bb2c2" stroke-width="1.6"/>
+<text x="235" y="185" fill="#183044" text-anchor="middle" font-size="21" font-weight="650">E</text>
+<circle cx="385" cy="178" r="20" fill="#fff" stroke="#9bb2c2" stroke-width="1.6"/>
+<text x="385" y="185" fill="#183044" text-anchor="middle" font-size="21" font-weight="650">F</text>
+<circle cx="531" cy="178" r="20" fill="#fff" stroke="#9bb2c2" stroke-width="1.6"/>
+<text x="531" y="185" fill="#183044" text-anchor="middle" font-size="21" font-weight="650">G</text>
+<circle cx="53" cy="247" r="20" fill="#fff" stroke="#9bb2c2" stroke-width="1.6"/>
+<text x="53" y="254" fill="#183044" text-anchor="middle" font-size="21" font-weight="650">H</text>
+<circle cx="349" cy="247" r="20" fill="#fff" stroke="#9bb2c2" stroke-width="1.6"/>
+<text x="349" y="254" fill="#183044" text-anchor="middle" font-size="21" font-weight="650">I</text>
+<circle cx="567" cy="247" r="20" fill="#fff" stroke="#9bb2c2" stroke-width="1.6"/>
+<text x="567" y="254" fill="#183044" text-anchor="middle" font-size="21" font-weight="650">J</text>
+<circle cx="89" cy="316" r="20" fill="#fff" stroke="#9bb2c2" stroke-width="1.6"/>
+<text x="89" y="323" fill="#183044" text-anchor="middle" font-size="21" font-weight="650">K</text>
+</g>
+</svg>

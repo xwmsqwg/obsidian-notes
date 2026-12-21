@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="472" viewBox="0 0 540 472" role="img" aria-labelledby="title desc">
+<title id="title">成绩权值的哈夫曼树</title><desc id="desc">根 N4 权重 100。向左走记 0，向右走记 1。从根读到五个叶子得中等 0、良好 11、及格 101、不及格 1000、优秀 1001。带权路径长度为 205。</desc>
+<rect width="540" height="472" rx="14" fill="#f4f8fb"/>
+<g font-family="Microsoft YaHei UI, system-ui, sans-serif" text-anchor="middle">
+<path d="M263 57L117 145" fill="none" stroke="#8195a7" stroke-width="2"/>
+<circle cx="190" cy="101" r="10" fill="#f4f8fb" stroke="#8195a7"/><text x="190" y="106" font-size="15" font-weight="700" fill="#31495c">0</text>
+<path d="M263 57L354 145" fill="none" stroke="#8195a7" stroke-width="2"/>
+<circle cx="308.5" cy="101" r="10" fill="#f4f8fb" stroke="#8195a7"/><text x="308.5" y="106" font-size="15" font-weight="700" fill="#31495c">1</text>
+<path d="M354 145L275 233" fill="none" stroke="#8195a7" stroke-width="2"/>
+<circle cx="314.5" cy="189" r="10" fill="#f4f8fb" stroke="#8195a7"/><text x="314.5" y="194" font-size="15" font-weight="700" fill="#31495c">0</text>
+<path d="M354 145L451 233" fill="none" stroke="#8195a7" stroke-width="2"/>
+<circle cx="402.5" cy="189" r="10" fill="#f4f8fb" stroke="#8195a7"/><text x="402.5" y="194" font-size="15" font-weight="700" fill="#31495c">1</text>
+<path d="M275 233L183 321" fill="none" stroke="#8195a7" stroke-width="2"/>
+<circle cx="229" cy="277" r="10" fill="#f4f8fb" stroke="#8195a7"/><text x="229" y="282" font-size="15" font-weight="700" fill="#31495c">0</text>
+<path d="M275 233L352 321" fill="none" stroke="#8195a7" stroke-width="2"/>
+<circle cx="313.5" cy="277" r="10" fill="#f4f8fb" stroke="#8195a7"/><text x="313.5" y="282" font-size="15" font-weight="700" fill="#31495c">1</text>
+<path d="M183 321L104 409" fill="none" stroke="#8195a7" stroke-width="2"/>
+<circle cx="143.5" cy="365" r="10" fill="#f4f8fb" stroke="#8195a7"/><text x="143.5" y="370" font-size="15" font-weight="700" fill="#31495c">0</text>
+<path d="M183 321L249 409" fill="none" stroke="#8195a7" stroke-width="2"/>
+<circle cx="216" cy="365" r="10" fill="#f4f8fb" stroke="#8195a7"/><text x="216" y="370" font-size="15" font-weight="700" fill="#31495c">1</text>
+<rect x="215" y="39" width="96" height="36" rx="7" fill="#fff" stroke="#8da2b4" stroke-width="1.5"/>
+<text x="263" y="63" font-size="18" font-weight="650" fill="#183044">N₄ · 100</text>
+<rect x="306" y="127" width="96" height="36" rx="7" fill="#fff" stroke="#8da2b4" stroke-width="1.5"/>
+<text x="354" y="151" font-size="18" font-weight="650" fill="#183044">N₃ · 60</text>
+<rect x="227" y="215" width="96" height="36" rx="7" fill="#fff" stroke="#8da2b4" stroke-width="1.5"/>
+<text x="275" y="239" font-size="18" font-weight="650" fill="#183044">N₂ · 30</text>
+<rect x="135" y="303" width="96" height="36" rx="7" fill="#fff" stroke="#8da2b4" stroke-width="1.5"/>
+<text x="183" y="327" font-size="18" font-weight="650" fill="#183044">N₁ · 15</text>
+<rect x="62" y="121" width="110" height="48" rx="7" fill="#e0f2ec" stroke="#197c70" stroke-width="1.5"/>
+<text x="117" y="143" font-size="18" font-weight="650" fill="#183044">中等 · 40</text>
+<text x="117" y="162" font-family="Consolas, monospace" font-size="16" font-weight="700" fill="#006359">0</text>
+<rect x="396" y="209" width="110" height="48" rx="7" fill="#e0f2ec" stroke="#197c70" stroke-width="1.5"/>
+<text x="451" y="231" font-size="18" font-weight="650" fill="#183044">良好 · 30</text>
+<text x="451" y="250" font-family="Consolas, monospace" font-size="16" font-weight="700" fill="#006359">11</text>
+<rect x="297" y="297" width="110" height="48" rx="7" fill="#e0f2ec" stroke="#197c70" stroke-width="1.5"/>
+<text x="352" y="319" font-size="18" font-weight="650" fill="#183044">及格 · 15</text>
+<text x="352" y="338" font-family="Consolas, monospace" font-size="16" font-weight="700" fill="#006359">101</text>
+<rect x="49" y="385" width="110" height="48" rx="7" fill="#e0f2ec" stroke="#197c70" stroke-width="1.5"/>
+<text x="104" y="407" font-size="18" font-weight="650" fill="#183044">不及格 · 5</text>
+<text x="104" y="426" font-family="Consolas, monospace" font-size="16" font-weight="700" fill="#006359">1000</text>
+<rect x="194" y="385" width="110" height="48" rx="7" fill="#e0f2ec" stroke="#197c70" stroke-width="1.5"/>
+<text x="249" y="407" font-size="18" font-weight="650" fill="#183044">优秀 · 10</text>
+<text x="249" y="426" font-family="Consolas, monospace" font-size="16" font-weight="700" fill="#006359">1001</text>
+<text x="270" y="456" font-size="16" fill="#40596d">边上标 0 / 1 · 叶结点内标权值与完整编码</text>
+</g></svg>
