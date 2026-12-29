@@ -107,8 +107,8 @@ void HeapAdjustUp(Heap* heap, int index)
 void HeapAdjustDown(Heap* heap, int index)
 {
 	/*
-	叶子节点  ：1 ~ n/2
-	非叶子节点：n/2+1 ~ n
+	非叶子节点：1 ~ n/2
+	叶子节点  ：n/2+1 ~ n
 	*/
     while (index <= heap->size / 2)
     {

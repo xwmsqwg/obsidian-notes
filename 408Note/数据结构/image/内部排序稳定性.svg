@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="815" viewBox="0 0 720 815" role="img" aria-labelledby="title desc">
+<title id="title">五种排序的稳定性反例</title>
+<desc id="desc">五组记录按数值升序排序，关键字 2 的两条记录 A 和 B 在各组中都改变了先后顺序。蓝实线跟踪 A，紫虚线跟踪 B。</desc>
+<rect width="720" height="815" rx="12" fill="#f7fafc"/>
+<g font-family="Microsoft YaHei, PingFang SC, sans-serif">
+<text x="24" y="40" font-size="26" font-weight="700" fill="#152f46" text-anchor="start">相同的两个 2，谁先谁后？</text>
+<text x="24" y="73" font-size="17" font-weight="400" fill="#475f72" text-anchor="start">只比较数字。字母标记原始身份，排序前 A 在 B 前面。</text>
+<path d="M545 34h28" stroke="#205ba2" stroke-width="3" />
+<text x="579" y="40" font-size="19" font-weight="700" fill="#205ba2" text-anchor="start">2A</text>
+<path d="M628 34h28" stroke="#764095" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="662" y="40" font-size="19" font-weight="700" fill="#764095" text-anchor="start">2B</text>
+<path d="M24,96 L696,96" stroke="#076760" stroke-width="2"/>
+<text x="24" y="157" font-size="19" font-weight="700" fill="#152f46" text-anchor="start">希尔排序</text>
+<text x="24" y="184" font-size="15" font-weight="600" fill="#076760" text-anchor="start">gap = 2</text>
+<text x="164" y="139" font-size="14" font-weight="400" fill="#475f72" text-anchor="middle">初始</text>
+<text x="164" y="201" font-size="14" font-weight="400" fill="#475f72" text-anchor="middle">最终</text>
+<rect x="200.0" y="116" width="48" height="34" rx="5" stroke="#205ba2" fill="#e4effd"/>
+<text x="224.0" y="140" font-size="19" font-weight="700" fill="#205ba2" text-anchor="middle">2A</text>
+<rect x="256.0" y="116" width="48" height="34" rx="5" stroke="#764095" fill="#f1e8fa"/>
+<text x="280.0" y="140" font-size="19" font-weight="700" fill="#764095" text-anchor="middle">2B</text>
+<rect x="312.0" y="116" width="48" height="34" rx="5" stroke="#c2d1dd" fill="#ffffff"/>
+<text x="336.0" y="140" font-size="19" font-weight="700" fill="#475f72" text-anchor="middle">1</text>
+<rect x="368.0" y="116" width="48" height="34" rx="5" stroke="#c2d1dd" fill="#ffffff"/>
+<text x="392.0" y="140" font-size="19" font-weight="700" fill="#475f72" text-anchor="middle">3</text>
+<rect x="200.0" y="178" width="48" height="34" rx="5" stroke="#c2d1dd" fill="#ffffff"/>
+<text x="224.0" y="202" font-size="19" font-weight="700" fill="#475f72" text-anchor="middle">1</text>
+<rect x="256.0" y="178" width="48" height="34" rx="5" stroke="#764095" fill="#f1e8fa"/>
+<text x="280.0" y="202" font-size="19" font-weight="700" fill="#764095" text-anchor="middle">2B</text>
+<rect x="312.0" y="178" width="48" height="34" rx="5" stroke="#205ba2" fill="#e4effd"/>
+<text x="336.0" y="202" font-size="19" font-weight="700" fill="#205ba2" text-anchor="middle">2A</text>
+<rect x="368.0" y="178" width="48" height="34" rx="5" stroke="#c2d1dd" fill="#ffffff"/>
+<text x="392.0" y="202" font-size="19" font-weight="700" fill="#475f72" text-anchor="middle">3</text>
+<path d="M224.0 150 C224.0 163 336.0 165 336.0 178" stroke="#f7fafc" stroke-width="6" fill="none"/><path d="M224.0 150 C224.0 163 336.0 165 336.0 178" stroke="#205ba2" stroke-width="2.6" fill="none" />
+<path d="M280.0 150 C280.0 163 280.0 165 280.0 178" stroke="#f7fafc" stroke-width="6" fill="none"/><path d="M280.0 150 C280.0 163 280.0 165 280.0 178" stroke="#764095" stroke-width="2.6" fill="none" stroke-dasharray="5 3"/>
+<text x="438" y="156" font-size="16" font-weight="400" fill="#152f46" text-anchor="start">1 和 2A 同组，2A 后移两位，</text>
+<text x="438" y="182" font-size="16" font-weight="400" fill="#152f46" text-anchor="start">越过了另一组的 2B。</text>
+<path d="M24,230 L696,230" stroke="#ccd9e1" stroke-width="1"/>
+<text x="24" y="288" font-size="19" font-weight="700" fill="#152f46" text-anchor="start">简单选择</text>
+<text x="24" y="315" font-size="15" font-weight="600" fill="#076760" text-anchor="start">最小值到位</text>
+<text x="164" y="270" font-size="14" font-weight="400" fill="#475f72" text-anchor="middle">初始</text>
+<text x="164" y="332" font-size="14" font-weight="400" fill="#475f72" text-anchor="middle">最终</text>
+<rect x="228.0" y="247" width="48" height="34" rx="5" stroke="#205ba2" fill="#e4effd"/>
+<text x="252.0" y="271" font-size="19" font-weight="700" fill="#205ba2" text-anchor="middle">2A</text>
+<rect x="284.0" y="247" width="48" height="34" rx="5" stroke="#764095" fill="#f1e8fa"/>
+<text x="308.0" y="271" font-size="19" font-weight="700" fill="#764095" text-anchor="middle">2B</text>
+<rect x="340.0" y="247" width="48" height="34" rx="5" stroke="#c2d1dd" fill="#ffffff"/>
+<text x="364.0" y="271" font-size="19" font-weight="700" fill="#475f72" text-anchor="middle">1</text>
+<rect x="228.0" y="309" width="48" height="34" rx="5" stroke="#c2d1dd" fill="#ffffff"/>
+<text x="252.0" y="333" font-size="19" font-weight="700" fill="#475f72" text-anchor="middle">1</text>
+<rect x="284.0" y="309" width="48" height="34" rx="5" stroke="#764095" fill="#f1e8fa"/>
+<text x="308.0" y="333" font-size="19" font-weight="700" fill="#764095" text-anchor="middle">2B</text>
+<rect x="340.0" y="309" width="48" height="34" rx="5" stroke="#205ba2" fill="#e4effd"/>
+<text x="364.0" y="333" font-size="19" font-weight="700" fill="#205ba2" text-anchor="middle">2A</text>
+<path d="M252.0 281 C252.0 294 364.0 296 364.0 309" stroke="#f7fafc" stroke-width="6" fill="none"/><path d="M252.0 281 C252.0 294 364.0 296 364.0 309" stroke="#205ba2" stroke-width="2.6" fill="none" />
+<path d="M308.0 281 C308.0 294 308.0 296 308.0 309" stroke="#f7fafc" stroke-width="6" fill="none"/><path d="M308.0 281 C308.0 294 308.0 296 308.0 309" stroke="#764095" stroke-width="2.6" fill="none" stroke-dasharray="5 3"/>
+<text x="438" y="287" font-size="16" font-weight="400" fill="#152f46" text-anchor="start">把 1 换到开头，2A 直接</text>
+<text x="438" y="313" font-size="16" font-weight="400" fill="#152f46" text-anchor="start">换到末尾，跨过了 2B。</text>
+<path d="M24,361 L696,361" stroke="#ccd9e1" stroke-width="1"/>
+<text x="24" y="419" font-size="19" font-weight="700" fill="#152f46" text-anchor="start">二路快排</text>
+<text x="24" y="446" font-size="15" font-weight="600" fill="#076760" text-anchor="start">首元作枢轴</text>
+<text x="164" y="401" font-size="14" font-weight="400" fill="#475f72" text-anchor="middle">初始</text>
+<text x="164" y="463" font-size="14" font-weight="400" fill="#475f72" text-anchor="middle">最终</text>
+<rect x="228.0" y="378" width="48" height="34" rx="5" stroke="#205ba2" fill="#e4effd"/>
+<text x="252.0" y="402" font-size="19" font-weight="700" fill="#205ba2" text-anchor="middle">2A</text>
+<rect x="284.0" y="378" width="48" height="34" rx="5" stroke="#764095" fill="#f1e8fa"/>
+<text x="308.0" y="402" font-size="19" font-weight="700" fill="#764095" text-anchor="middle">2B</text>
+<rect x="340.0" y="378" width="48" height="34" rx="5" stroke="#c2d1dd" fill="#ffffff"/>
+<text x="364.0" y="402" font-size="19" font-weight="700" fill="#475f72" text-anchor="middle">1</text>
+<rect x="228.0" y="440" width="48" height="34" rx="5" stroke="#c2d1dd" fill="#ffffff"/>
+<text x="252.0" y="464" font-size="19" font-weight="700" fill="#475f72" text-anchor="middle">1</text>
+<rect x="284.0" y="440" width="48" height="34" rx="5" stroke="#764095" fill="#f1e8fa"/>
+<text x="308.0" y="464" font-size="19" font-weight="700" fill="#764095" text-anchor="middle">2B</text>
+<rect x="340.0" y="440" width="48" height="34" rx="5" stroke="#205ba2" fill="#e4effd"/>
+<text x="364.0" y="464" font-size="19" font-weight="700" fill="#205ba2" text-anchor="middle">2A</text>
+<path d="M252.0 412 C252.0 425 364.0 427 364.0 440" stroke="#f7fafc" stroke-width="6" fill="none"/><path d="M252.0 412 C252.0 425 364.0 427 364.0 440" stroke="#205ba2" stroke-width="2.6" fill="none" />
+<path d="M308.0 412 C308.0 425 308.0 427 308.0 440" stroke="#f7fafc" stroke-width="6" fill="none"/><path d="M308.0 412 C308.0 425 308.0 427 308.0 440" stroke="#764095" stroke-width="2.6" fill="none" stroke-dasharray="5 3"/>
+<text x="438" y="418" font-size="16" font-weight="400" fill="#152f46" text-anchor="start">1 填左坑，左指针越过 2B。</text>
+<text x="438" y="444" font-size="16" font-weight="400" fill="#152f46" text-anchor="start">枢轴 2A 最后填入右坑。</text>
+<path d="M24,492 L696,492" stroke="#ccd9e1" stroke-width="1"/>
+<text x="24" y="550" font-size="19" font-weight="700" fill="#152f46" text-anchor="start">三路快排</text>
+<text x="24" y="577" font-size="15" font-weight="600" fill="#076760" text-anchor="start">扩大小于区</text>
+<text x="164" y="532" font-size="14" font-weight="400" fill="#475f72" text-anchor="middle">初始</text>
+<text x="164" y="594" font-size="14" font-weight="400" fill="#475f72" text-anchor="middle">最终</text>
+<rect x="200.0" y="509" width="48" height="34" rx="5" stroke="#205ba2" fill="#e4effd"/>
+<text x="224.0" y="533" font-size="19" font-weight="700" fill="#205ba2" text-anchor="middle">2A</text>
+<rect x="256.0" y="509" width="48" height="34" rx="5" stroke="#764095" fill="#f1e8fa"/>
+<text x="280.0" y="533" font-size="19" font-weight="700" fill="#764095" text-anchor="middle">2B</text>
+<rect x="312.0" y="509" width="48" height="34" rx="5" stroke="#c2d1dd" fill="#ffffff"/>
+<text x="336.0" y="533" font-size="19" font-weight="700" fill="#475f72" text-anchor="middle">3</text>
+<rect x="368.0" y="509" width="48" height="34" rx="5" stroke="#c2d1dd" fill="#ffffff"/>
+<text x="392.0" y="533" font-size="19" font-weight="700" fill="#475f72" text-anchor="middle">1</text>
+<rect x="200.0" y="571" width="48" height="34" rx="5" stroke="#c2d1dd" fill="#ffffff"/>
+<text x="224.0" y="595" font-size="19" font-weight="700" fill="#475f72" text-anchor="middle">1</text>
+<rect x="256.0" y="571" width="48" height="34" rx="5" stroke="#764095" fill="#f1e8fa"/>
+<text x="280.0" y="595" font-size="19" font-weight="700" fill="#764095" text-anchor="middle">2B</text>
+<rect x="312.0" y="571" width="48" height="34" rx="5" stroke="#205ba2" fill="#e4effd"/>
+<text x="336.0" y="595" font-size="19" font-weight="700" fill="#205ba2" text-anchor="middle">2A</text>
+<rect x="368.0" y="571" width="48" height="34" rx="5" stroke="#c2d1dd" fill="#ffffff"/>
+<text x="392.0" y="595" font-size="19" font-weight="700" fill="#475f72" text-anchor="middle">3</text>
+<path d="M224.0 543 C224.0 556 336.0 558 336.0 571" stroke="#f7fafc" stroke-width="6" fill="none"/><path d="M224.0 543 C224.0 556 336.0 558 336.0 571" stroke="#205ba2" stroke-width="2.6" fill="none" />
+<path d="M280.0 543 C280.0 556 280.0 558 280.0 571" stroke="#f7fafc" stroke-width="6" fill="none"/><path d="M280.0 543 C280.0 556 280.0 558 280.0 571" stroke="#764095" stroke-width="2.6" fill="none" stroke-dasharray="5 3"/>
+<text x="438" y="549" font-size="16" font-weight="400" fill="#152f46" text-anchor="start">先交换 3 和 1，再把 1 换到</text>
+<text x="438" y="575" font-size="16" font-weight="400" fill="#152f46" text-anchor="start">左端，2A 落到 2B 后面。</text>
+<path d="M24,623 L696,623" stroke="#ccd9e1" stroke-width="1"/>
+<text x="24" y="681" font-size="19" font-weight="700" fill="#152f46" text-anchor="start">堆排序</text>
+<text x="24" y="708" font-size="15" font-weight="600" fill="#076760" text-anchor="start">堆顶与堆尾交换</text>
+<text x="164" y="663" font-size="14" font-weight="400" fill="#475f72" text-anchor="middle">初始</text>
+<text x="164" y="725" font-size="14" font-weight="400" fill="#475f72" text-anchor="middle">最终</text>
+<rect x="256.0" y="640" width="48" height="34" rx="5" stroke="#205ba2" fill="#e4effd"/>
+<text x="280.0" y="664" font-size="19" font-weight="700" fill="#205ba2" text-anchor="middle">2A</text>
+<rect x="312.0" y="640" width="48" height="34" rx="5" stroke="#764095" fill="#f1e8fa"/>
+<text x="336.0" y="664" font-size="19" font-weight="700" fill="#764095" text-anchor="middle">2B</text>
+<rect x="256.0" y="702" width="48" height="34" rx="5" stroke="#764095" fill="#f1e8fa"/>
+<text x="280.0" y="726" font-size="19" font-weight="700" fill="#764095" text-anchor="middle">2B</text>
+<rect x="312.0" y="702" width="48" height="34" rx="5" stroke="#205ba2" fill="#e4effd"/>
+<text x="336.0" y="726" font-size="19" font-weight="700" fill="#205ba2" text-anchor="middle">2A</text>
+<path d="M280.0 674 C280.0 687 336.0 689 336.0 702" stroke="#f7fafc" stroke-width="6" fill="none"/><path d="M280.0 674 C280.0 687 336.0 689 336.0 702" stroke="#205ba2" stroke-width="2.6" fill="none" />
+<path d="M336.0 674 C336.0 687 280.0 689 280.0 702" stroke="#f7fafc" stroke-width="6" fill="none"/><path d="M336.0 674 C336.0 687 280.0 689 280.0 702" stroke="#764095" stroke-width="2.6" fill="none" stroke-dasharray="5 3"/>
+<text x="438" y="680" font-size="16" font-weight="400" fill="#152f46" text-anchor="start">两项已经构成大根堆。</text>
+<text x="438" y="706" font-size="16" font-weight="400" fill="#152f46" text-anchor="start">取出堆顶时照样交换两项。</text>
+<path d="M24,758 L696,758" stroke="#076760" stroke-width="1"/>
+<text x="24" y="793" font-size="16" font-weight="600" fill="#076760" text-anchor="start">判定不稳定，只需找到一组输入，证明排序结束后同键记录的相对次序改变。</text>
+</g></svg>
